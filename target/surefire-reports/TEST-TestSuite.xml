@@ -1,0 +1,1189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="56.439" tests="6" errors="0" skipped="0" failures="4">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="sun.awt.enableExtraMouseButtons" value="true"/>
+    <property name="java.class.path" value="C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\target\test-classes;C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\target\classes;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-java\4.54.0\selenium-java-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.54.0\selenium-chrome-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.54.0\selenium-chromium-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.54.0\selenium-devtools-latest-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.54.0\selenium-devtools-v156-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.54.0\selenium-devtools-v157-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.54.0\selenium-devtools-v158-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.54.0\selenium-edge-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.54.0\selenium-firefox-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.54.0\selenium-ie-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\pyadav\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\pyadav\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\pyadav\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\pyadav\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\pyadav\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\pyadav\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.54.0\selenium-safari-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi\6.0.0\poi-6.0.0.jar;C:\Users\pyadav\.m2\repository\commons-codec\commons-codec\1.23.0\commons-codec-1.23.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-collections4\4.6.0\commons-collections4-4.6.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\pyadav\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi-ooxml\6.0.0\poi-ooxml-6.0.0.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi-ooxml-lite\6.0.0\poi-ooxml-lite-6.0.0.jar;C:\Users\pyadav\.m2\repository\org\apache\xmlbeans\xmlbeans\5.4.1\xmlbeans-5.4.1.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\pyadav\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-core\2.26.1\log4j-core-2.26.1.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar;C:\Users\pyadav\.m2\repository\commons-io\commons-io\2.22.0\commons-io-2.22.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-lang3\3.22.0\commons-lang3-3.22.0.jar;C:\Users\pyadav\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\pyadav\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\pyadav\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\pyadav\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\pyadav\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\pyadav\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\pyadav\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\pyadav\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\pyadav\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\pyadav\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.26.1\log4j-slf4j2-impl-2.26.1.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar;C:\Users\pyadav\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\pyadav\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;C:\Users\pyadav\.m2\repository\org\quartz-scheduler\quartz\2.5.1\quartz-2.5.1.jar;C:\Users\pyadav\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.4\jakarta.xml.bind-api-4.0.4.jar;C:\Users\pyadav\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Users\pyadav\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.12.v20260826-1216\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\pyadav\AppData\Local\Temp\surefire6139195660415067397\surefirebooter-20261215205404054_3.jar C:\Users\pyadav\AppData\Local\Temp\surefire6139195660415067397 2026-12-15T20-54-03_959-jvmRun1 surefire-20261215205404054_1tmp surefire_0-20261215205404054_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\target\test-classes;C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\target\classes;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-java\4.54.0\selenium-java-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.54.0\selenium-chrome-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.54.0\selenium-chromium-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.54.0\selenium-devtools-latest-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.54.0\selenium-devtools-v156-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.54.0\selenium-devtools-v157-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.54.0\selenium-devtools-v158-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.54.0\selenium-edge-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.54.0\selenium-firefox-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.54.0\selenium-ie-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\pyadav\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\pyadav\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\pyadav\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\pyadav\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\pyadav\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\pyadav\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\pyadav\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.54.0\selenium-safari-driver-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi\6.0.0\poi-6.0.0.jar;C:\Users\pyadav\.m2\repository\commons-codec\commons-codec\1.23.0\commons-codec-1.23.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-collections4\4.6.0\commons-collections4-4.6.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\pyadav\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi-ooxml\6.0.0\poi-ooxml-6.0.0.jar;C:\Users\pyadav\.m2\repository\org\apache\poi\poi-ooxml-lite\6.0.0\poi-ooxml-lite-6.0.0.jar;C:\Users\pyadav\.m2\repository\org\apache\xmlbeans\xmlbeans\5.4.1\xmlbeans-5.4.1.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\pyadav\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-core\2.26.1\log4j-core-2.26.1.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar;C:\Users\pyadav\.m2\repository\commons-io\commons-io\2.22.0\commons-io-2.22.0.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-lang3\3.22.0\commons-lang3-3.22.0.jar;C:\Users\pyadav\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\pyadav\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\pyadav\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\pyadav\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\pyadav\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\pyadav\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\pyadav\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\pyadav\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\pyadav\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\pyadav\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\pyadav\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.26.1\log4j-slf4j2-impl-2.26.1.jar;C:\Users\pyadav\.m2\repository\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar;C:\Users\pyadav\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\pyadav\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;C:\Users\pyadav\.m2\repository\org\quartz-scheduler\quartz\2.5.1\quartz-2.5.1.jar;C:\Users\pyadav\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.4\jakarta.xml.bind-api-4.0.4.jar;C:\Users\pyadav\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\pyadav"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Users\pyadav\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.12.v20260826-1216\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\pyadav\AppData\Local\Temp\surefire6139195660415067397\surefirebooter-20261215205404054_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-LTS"/>
+    <property name="user.name" value="pyadav"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.12.1+1"/>
+    <property name="localRepository" value="C:\Users\pyadav\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\pyadav\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="user.dir" value="C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\pyadav\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.12.v20260826-1216\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/pyadav/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.12.v20260826-1216/jre/bin/server;C:/Users/pyadav/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.12.v20260826-1216/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft VS Code\bin;C:\Users\pyadav\Downloads\selenium-java-4.48.0;C:\Program Files\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Users\pyadav\Downloads\apache-maven-3.10.3-bin\apache-maven-3.10.3\bin;C:\Program Files\Java\jdk-21.0.13.1\bin;C:\Users\pyadav\AppData\Local\Microsoft\WindowsApps;C:\Users\pyadav\AppData\Local\Programs\Git\cmd;C:\Users\pyadav\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.12.1+1-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="varify_loginDDT[raj_001, , invalid](1)" classname="testCases.TC_003_LoginDDT" time="10.76">
+    <failure message="Login test failed: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@id=&apos;WelcomeContent&apos;]&quot;}&#10;  (Session info: chrome=159.0.8154.59)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12.1&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id=&apos;WelcomeContent&apos;]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6f341f98695b6547dab6258afc988d92" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Login test failed: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.testng.Assert.fail(Assert.java:99)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	... 30 more
+]]></failure>
+    <system-out><![CDATA[Operating System: Windows
+Browser: chrome
+Current URL: https://petstore.octoperf.com/account
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="Sdmmc1jJiVlgdgFzIGnW85CFF0JTFUkfN-u7VcK6l6xhHO4SMTGaCFQ4pRWqtNcW"><input type="hidden" name="__fp" value="5-U_nF79fHrnEV4Yq3iefAgx0mth1vAmUhSsJU6xUvoSJxWh"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+            <ul class="messages"><li>Invalid username or password.  Signon failed.</li></ul>
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="wEo3QRn9qKDUAegdSYbqFgJF5-nvxpJJbcklnsYFMMeIlReclwudElAir2ekgNS_"><input type="hidden" name="__fp" value="OtXGhXBo3w17bm13xIzeQHsQPg7LFxTvqnbt48fXWphf9F1S"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+]]></system-out>
+    <system-err><![CDATA[2026-12-15T15:24:04.693114900Z main ERROR appender RollingFile has no parameter that matches element PatternLayout
+2026-12-15T15:24:04.699527100Z main ERROR Unrecognized format specifier []
+2026-12-15T15:24:04.699527100Z main ERROR Empty conversion specifier starting at position 20 in conversion pattern.
+Dec 15, 2026 8:54:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 159, returning the closest version; found: 158; Please update to a Selenium version that supports CDP version 159
+2026-12-15T15:24:13.875035100Z main ERROR Unable to delete file C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: java.nio.file.FileSystemException C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: The process cannot access the file because it is being used by another process
+2026-12-15T15:24:14.003557700Z main ERROR Unable to delete file C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: java.nio.file.FileSystemException C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: The process cannot access the file because it is being used by another process
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></system-err>
+  </testcase>
+  <testcase name="varify_loginDDT[raj_001, raj@123, valid](2)" classname="testCases.TC_003_LoginDDT" time="1.542">
+    <system-out><![CDATA[Current URL: https://petstore.octoperf.com/account
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="QOHg67Bt81KMnwZvvHyM5BwOwHyC_Z9xZZEP-3_ZI4hzMjxAYAybQijkR5-GQNzF"><input type="hidden" name="__fp" value="lJhLyiiA288JfiC9s0gd9d3zUtdyRFT16LuVXFgX21bl7lqC"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="KhoGW472tEVcxNDrCpMgIAl-JlYEunVLn6JxzDByxaB3qOj6qGfa16kho34R4u8H"><input type="hidden" name="__fp" value="NygxYhDmq75iQLab3CdmF8brNETbarG0U7IVWw5Zkfi4Y2eb"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+Welcome Raj!
+Welcome Message: Welcome Raj!
+]]></system-out>
+    <system-err><![CDATA[2026-12-15T15:24:24.813112800Z main ERROR Unable to delete file C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: java.nio.file.FileSystemException C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: The process cannot access the file because it is being used by another process
+]]></system-err>
+  </testcase>
+  <testcase name="varify_loginDDT[raj_002, raj2@123, valid](3)" classname="testCases.TC_003_LoginDDT" time="10.68">
+    <failure message="Login test failed: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@id=&apos;WelcomeContent&apos;]&quot;}&#10;  (Session info: chrome=159.0.8154.59)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12.1&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id=&apos;WelcomeContent&apos;]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6f341f98695b6547dab6258afc988d92" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Login test failed: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.testng.Assert.fail(Assert.java:99)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	... 30 more
+]]></failure>
+    <system-out><![CDATA[Current URL: https://petstore.octoperf.com/account/signon
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="AmjKvq9Pies_TFzoEg_aRJ_dehiscbovfvEQuCXrVWLx4OVsYoO1b6nMpI0pxQ44"><input type="hidden" name="__fp" value="pFIRkuhJ_ZrP1wrYLvKxjKKzUvzP__fsw8sHzxwmsXKNKDu2"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+            <ul class="messages"><li>Invalid username or password.  Signon failed.</li></ul>
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="yq-5WTVnZTCnqmprlwoaEugGO6Dq_UtpweXKzeqKGh07sxT1YojnOaGWYNWi4cE8"><input type="hidden" name="__fp" value="HeWmdeShyeKZCx5LYONBJzNAaq_srYzmAQSj1Yw7DNvHOF2U"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+]]></system-out>
+    <system-err><![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></system-err>
+  </testcase>
+  <testcase name="varify_loginDDT[ram_001, ram@123, valid](4)" classname="testCases.TC_003_LoginDDT" time="1.503">
+    <system-out><![CDATA[Current URL: https://petstore.octoperf.com/account
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="GzikT0sJL5-HGSu6uHF3H8jPlQ6RcM38UYicLcEu8LquLBn73AolEvkGatIhYIru"><input type="hidden" name="__fp" value="nrvXViVMXuIT4WiVbegelwhb6LG__PQG2b-6BtIDd1GeY2GT"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="EMyRjd2YFF9_coJKmBVKY92lnS3Op3jcyw_AlC1yBSt3cDyz8_UfzZ6x94SvUnJ7"><input type="hidden" name="__fp" value="AenCYS08xPNArq7Ku89Eo_ZtXTBy6Y7NAkIVUSVvYc9LfZ1Z"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+Welcome Ram!
+Welcome Message: Welcome Ram!
+]]></system-out>
+    <system-err><![CDATA[2026-12-15T15:24:37.197912300Z main ERROR Unable to delete file C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: java.nio.file.FileSystemException C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: The process cannot access the file because it is being used by another process
+]]></system-err>
+  </testcase>
+  <testcase name="varify_loginDDT[ram2_001, ram2@123, invalid](5)" classname="testCases.TC_003_LoginDDT" time="10.679">
+    <failure message="Login test failed: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@id=&apos;WelcomeContent&apos;]&quot;}&#10;  (Session info: chrome=159.0.8154.59)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12.1&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id=&apos;WelcomeContent&apos;]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6f341f98695b6547dab6258afc988d92" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Login test failed: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.testng.Assert.fail(Assert.java:99)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	... 30 more
+]]></failure>
+    <system-out><![CDATA[Current URL: https://petstore.octoperf.com/account
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="tBuIjFg_BXlxfQKfIPFZmMn0Sil06lBf0WRgE6Dg8FSuiOfx7ziRXXvvk_m3zujO"><input type="hidden" name="__fp" value="LsIWM_F5eU_wJZDB0BZa8vpRe8K3urF9pL1_hCdG7g6YszaW"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+            <ul class="messages"><li>Invalid username or password.  Signon failed.</li></ul>
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="FWFUiJ45fimr_5vBY41TZO6hEd-zHh_8zzYuZs-Tke4Ot-4vLxvArblvatZycJYd"><input type="hidden" name="__fp" value="FZ6Io2L-IF-knhaCG7BpCUbUKdWqzPoXouLhNPWc2OO4mQr5"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+]]></system-out>
+    <system-err><![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></system-err>
+  </testcase>
+  <testcase name="varify_loginDDT[, ram2@123, invalid](6)" classname="testCases.TC_003_LoginDDT" time="10.902">
+    <failure message="Login test failed: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@id=&apos;WelcomeContent&apos;]&quot;}&#10;  (Session info: chrome=159.0.8154.59)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12.1&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id=&apos;WelcomeContent&apos;]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6f341f98695b6547dab6258afc988d92" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Login test failed: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.testng.Assert.fail(Assert.java:99)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	... 30 more
+]]></failure>
+    <system-out><![CDATA[Current URL: https://petstore.octoperf.com/account/signon
+Page Title: JPetStore Demo
+Page Source: <html lang="en"><head>
+    <link rel="StyleSheet" href="/css/jpetstore.css" type="text/css" media="screen">
+    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org">
+    <title>JPetStore Demo</title>
+    <meta content="text/html; charset=windows-1252" http-equiv="Content-Type">
+    <meta http-equiv="Cache-Control" content="max-age=0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+    <meta http-equiv="Pragma" content="no-cache">
+</head>
+
+<body>
+
+    <div id="Header">
+
+        <div id="Logo">
+            <div id="LogoContent">&nbsp;<a href="/catalog"><img src="/images/logo-topbar.svg"></a></div>
+        </div>
+
+        <div id="Menu">
+            <div id="MenuContent">
+                <a href="/cart"><img align="middle" name="img_cart" src="/images/cart.gif"></a>
+                <img align="middle" src="/images/separator.gif">
+                
+                    
+                        <a href="/account">Sign In</a>
+                    
+                    
+                
+                <img align="middle" src="/images/separator.gif">
+                <a href="/help.html">?</a>
+            </div>
+        </div>
+
+        <div id="Search">
+            <div id="SearchContent">
+                <form method="get" action="/catalog/searchProducts">
+                    <input type="text" name="keyword" size="14">
+                    <input type="submit" name="searchProducts" value="Search">
+                <div style="display: none;"><input type="hidden" name="_sourcePage" value="okmsfagRlKfGGciDcdIuqXgKz91AN71GCm03jaXG90mJ1u9a5N-5Z6lJlYzgnMjv"><input type="hidden" name="__fp" value="U3tsPXBP1xugOd1UpYJpzLk_cki311CZJErrOzZif-qNGIfc"></div></form>
+            </div>
+        </div>
+
+        <div id="QuickLinks">
+            <a href="/catalog/viewCategory?categoryId=FISH"><img src="/images/sm_fish.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=DOGS"><img src="/images/sm_dogs.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=REPTILES"><img src="/images/sm_reptiles.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=CATS"><img src="/images/sm_cats.gif"></a>
+            <img src="/images/separator.gif">
+            <a href="/catalog/viewCategory?categoryId=BIRDS"><img src="/images/sm_birds.gif"></a>
+        </div>
+
+    </div>
+
+    <div id="Content">
+        
+            <ul class="messages"><li>Invalid username or password.  Signon failed.</li></ul>
+        
+
+
+<div id="Catalog">
+    <form method="post" action="/account/signon">
+
+        <p>Please enter your username and password.</p>
+        <p>Username:<input type="text" name="username" value="j2ee"> <br>
+        Password:<input type="password" name="password" value="j2ee"></p>
+        <input type="submit" name="signon" value="Login">
+
+    <div style="display: none;"><input type="hidden" name="_sourcePage" value="RwlkmHyDRovl1rjIz0TxkHwiM1FNNzP5jcTAz5Z14Q43FOFAo6D095QZqlKNIt6G"><input type="hidden" name="__fp" value="1V-uk7rcfzPRx7FQmlvSplUS7U5-r_otYqQb9xkaeO48-yOr"></div></form>
+    Need a user name and password? <a href="/account/new">Register Now!</a>
+</div>
+
+
+</div>
+
+<div id="CTA">
+Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!
+</div>
+
+<div id="Footer">
+
+<div id="PoweredBy">
+&nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com</a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org</a>
+</div>
+
+<div id="Banner"></div>
+
+</div>
+
+
+
+
+</body></html>
+]]></system-out>
+    <system-err><![CDATA[2026-12-15T15:24:49.217660100Z main ERROR Unable to delete file C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: java.nio.file.FileSystemException C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\.\logs\automation.log: The process cannot access the file because it is being used by another process
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='WelcomeContent']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f341f98695b6547dab6258afc988d92, findElement {using=xpath, value=//div[@id='WelcomeContent']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\pyadav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58468}, goog:processID: 21852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58468/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f341f98695b6547dab6258afc988d92
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.getText(Unknown Source)
+	at pageObjects.myAccountPage.getWelcomeVarificationF(myAccountPage.java:26)
+	at testCases.TC_003_LoginDDT.varify_loginDDT(TC_003_LoginDDT.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></system-err>
+  </testcase>
+</testsuite>

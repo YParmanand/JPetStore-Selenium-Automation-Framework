@@ -1,0 +1,79 @@
+package testCases;
+
+import org.testng.annotations.Test;
+
+import pageObjects.AddToCartPage;
+import pageObjects.HomePage;
+import pageObjects.LoginPage;
+import pageObjects.SelectCategoryPage;
+import pageObjects.SelectProductPage;
+import pageObjects.myAccountPage;
+import testBase.BaseClass;
+
+public class TC_006_AddToCartTest extends BaseClass {
+	
+	@Test
+	public void varifyCategory() throws InterruptedException {
+		
+		
+		//1.Go to where your sign in link is :
+				HomePage hp=new HomePage(driver);
+				hp.ClicklinkSign();
+			  
+				logger.info("*****HomePage clicked ********");
+				
+				//2. Login Page 
+				 LoginPage lg=new LoginPage(driver);
+				 
+				 lg.setUserName(p.getProperty("Username"));   // "raj_001"
+				 lg.setPassword(p.getProperty("password"));   //   "raj@123"
+				 
+				 //System.out.println(lg.setUserName("raj_001"));
+				 Thread.sleep(2000);
+				 lg.clickLogin();
+				 
+				 logger.info("*****LoginPage clicked ********");
+				 
+				 //3.Go to my Account page and varify you confiramtion sms
+				 myAccountPage myacc=new myAccountPage(driver);
+				 String acturalsms= myacc.getWelcomeVarificationF();
+				 System.out.println(acturalsms);
+				 //Assert.assertEquals(acturalsms, "Welcome !");  //"Welcome Raj!"
+
+	
+	           //4. Go to catagory page
+				 
+				 SelectCategoryPage selCate=new SelectCategoryPage(driver);
+	            logger.info("*** Now we are selecting category from My accountPage ****");
+	            
+	            Thread.sleep(1000);
+	            selCate.ClickfishCategoryLink();
+	            
+	            logger.info("*** Now we have selected Fish category from My accountPage ****");
+	            
+	          //5. Go to select productPage to seletct Specific Fish page
+				 
+	            SelectProductPage selAnyfish=new SelectProductPage(driver);
+	            
+	            logger.info("*** Now we are selecting FI-SW-01 Fish from Fish category from SelectProductPage ****");
+	            
+	            Thread.sleep(1000);
+	            selAnyfish.ClicksepecificfishLink();
+	            
+	            logger.info("*** Now we Have selected FI-SW-01 Fish from Fish category from SelectProductPage ****");
+	          
+	           
+	          //6. Go to select AddTocartPage to add one Specific Fish tocart
+				 
+	            AddToCartPage addtocard=new AddToCartPage(driver);
+	            
+	            logger.info("*** Now we are adding FI-SW-01 Fish to my cart from AddTocart Page ****");
+	            
+	            Thread.sleep(1000);
+	            addtocard.ClicksepecificfishLink();
+	            
+	            logger.info("*** Now we have added FI-SW-01 Fish to my cart from AddTocart Page ****");
+	
+	}
+
+}
