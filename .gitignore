@@ -1,19 +1,11 @@
 
-# Maven generated files
 target/
-
-# Log files
 logs/
 *.log
-
-# Generated automation reports
 reports/
 
-# Eclipse files
 .classpath
 .project
 .settings/
-
-# Operating system files
 .DS_Store
 Thumbs.db
