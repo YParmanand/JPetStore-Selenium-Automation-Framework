@@ -57,7 +57,7 @@ public class QuartzScheduler {
 
         // 4. Schedule the Job
         scheduler.scheduleJob(job, trigger);
-
+   
         // 5. Start Scheduler
         scheduler.start();
 

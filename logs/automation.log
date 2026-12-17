@@ -1,7 +1,0 @@
-20:01:11.326 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\pyadav\Desktop\Parmanand Yadav\SeleniumWithJava\JpetStoreDemo\testng.xml"
-20:01:18.893 [main] INFO  testCases.TC_001_AccountRegistrationTest - *** Starting of Testcase_001 ***
-20:01:18.921 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***Clicked n Sign link***
-20:01:19.251 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***Clicked on Register link***
-20:01:19.557 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***Intering the details in inputs box......***
-20:01:20.277 [main] INFO  testCases.TC_001_AccountRegistrationTest - ***Intered the details in inputs box......***
-20:01:21.699 [main] INFO  testCases.TC_001_AccountRegistrationTest - *** Click on Register button ...........***

@@ -28,10 +28,12 @@
             <version>3.5.4</version>
             <configuration>
                 <suiteXmlFiles>
+                
                  <!--  Putt here all .xml file name with specific name to execute that textcase   -->
-                    <!-- <suiteXmlFile>crossbrowsertesting.xml</suiteXmlFile>  -->
-                     <suiteXmlFile>testng.xml</suiteXmlFile>  
-                   <!--  <suiteXmlFile>final.xml</suiteXmlFile>   -->
+                 
+                     <!--  <suiteXmlFile>crossbrowsertesting.xml</suiteXmlFile>   -->
+                     <!-- <suiteXmlFile>testng.xml</suiteXmlFile>                 --> 
+                     <suiteXmlFile>final.xml</suiteXmlFile>  
                 </suiteXmlFiles>
             </configuration>
         </plugin>
