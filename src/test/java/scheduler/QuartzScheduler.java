@@ -46,7 +46,7 @@ public class QuartzScheduler {
         Trigger trigger = newTrigger()
                 .withIdentity("dailyTrigger", "automationGroup")
                 .withSchedule(
-                		cronSchedule("0 40 17 * * ?")
+                		cronSchedule("0 00 18 * * ?")
                         .inTimeZone(zone)
                 ) 
                 .build();
