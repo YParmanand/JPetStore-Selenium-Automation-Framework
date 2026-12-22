@@ -3,14 +3,10 @@ package Utilies;
 import java.awt.Desktop;
 import java.io.File;
 import java.io.IOException;
-import java.net.URL;
-import java.sql.Date;
 import java.text.SimpleDateFormat;
 import java.util.List;
 
-import org.apache.commons.mail.DefaultAuthenticator;
-import org.apache.commons.mail.ImageHtmlEmail;
-import org.apache.commons.mail.resolver.DataSourceUrlResolver;
+import org.slf4j.helpers.Reporter;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -103,21 +99,57 @@ public void onStart(ITestContext testContext) {
 		
 		
 		
-		public void onFinish(ITestContext testContext) {
-			
-			extent.flush();
-			String path0fExtentReport = System.getProperty("user.dir")+"\\reports\\"+repName;
-		    File extentReport = new File(path0fExtentReport);
-			
-		    try {
-				Desktop.getDesktop().browse(extentReport.toURI());
-			} 
-			catch (IOException e) 
-			{
-				e.printStackTrace();
+//		public void onFinish(ITestContext testContext) {
+//			
+//			extent.flush();
+//			String path0fExtentReport = System.getProperty("user.dir")+"\\reports\\"+repName;
+//		    File extentReport = new File(path0fExtentReport);
+//			
+//		    try {
+//				Desktop.getDesktop().browse(extentReport.toURI());
+//				
+//			} 
+//			catch (IOException e) 
+//			{
+//				e.printStackTrace();
+//
+//			}
+//		}
+		
+		
 
-			}
-		}
+@Override
+public void onFinish(ITestContext testContext) {
+
+    // Generate and save the Extent HTML report
+    extent.flush();
+
+    String path0fExtentReport = System.getProperty("user.dir")
+            + "\\reports\\" + repName;
+
+    File extentReport = new File(path0fExtentReport);
+
+    // Do not open the report automatically when running through Jenkins
+    if (System.getenv("JENKINS_HOME") == null
+            && System.getenv("JENKINS_URL") == null) {
+
+        try {
+            if (Desktop.isDesktopSupported()) {
+                Desktop.getDesktop().browse(extentReport.toURI());
+            }
+
+        } catch (Exception e) {
+            System.out.println("Unable to open Extent Report automatically.");
+            e.printStackTrace();
+        }
+
+    } else {
+        System.out.println("Jenkins execution detected.");
+        System.out.println("Extent Report generated successfully at: "
+                + extentReport.getAbsolutePath());
+    }
+}
+
 		
 		
 		// This is for sending direct Screenshor and file to specific email
